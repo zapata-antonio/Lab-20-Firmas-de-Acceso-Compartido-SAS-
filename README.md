@@ -57,6 +57,11 @@ Se muestra la configuración del SAS, incluyendo permisos (lectura) y la fecha/h
 
 Se muestra el blob cargando en el navegador y la URL contiene el token SAS como parámetros (`sv`, `se`, `sp`, `sig`).
 
+### 03 – Validación negativa (SAS expirado)
+<img src="images/03-sas-expired.png" width="800">
+
+Se muestra el error de autenticación indicando que la firma ya no es válida porque el SAS ha quedado fuera del intervalo de tiempo (expirado). Esto confirma que el acceso es temporal y se revoca automáticamente.
+
 ---
 
 ## Checklist de verificación
@@ -65,6 +70,7 @@ Se muestra el blob cargando en el navegador y la URL contiene el token SAS como 
 - [x] SAS generado con permisos mínimos (Read)
 - [x] Caducidad configurada a 1 hora
 - [x] Acceso validado desde incógnito usando la URL con token
+- [x] Se verifica que al expirar el SAS la URL deja de funcionar
 
 ---
 
